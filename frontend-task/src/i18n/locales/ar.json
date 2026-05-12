@@ -1,0 +1,453 @@
+{
+  "app": {
+    "name": "طلب طعام"
+  },
+  "errors": {
+    "network": "تعذّر الاتصال بالخادم. تحقّق من الشبكة.",
+    "unexpected": "حدث خطأ ما"
+  },
+  "ui": {
+    "skipToContent": "تخطّي إلى المحتوى الرئيسي",
+    "paginationNav": "ترقيم الصفحات"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "menu": "القائمة",
+    "cart": "السلة",
+    "dashboard": "لوحة التحكم",
+    "orders": "طلباتي",
+    "admin": "الإدارة",
+    "ariaMain": "التنقل الرئيسي",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج"
+  },
+  "menu": {
+    "title": "قائمتنا",
+    "subtitle": "ابحث، صفِّ حسب الفئة، وأضف المفضلات — طازجة من المطبخ.",
+    "searchPlaceholder": "ابحث عن الأطباق أو المكونات…",
+    "allCategories": "الكل",
+    "resultsMeta": "{{showing}} عنصراً · {{total}} مطابقة",
+    "noResults": "لا توجد أطباق مطابقة. جرّب فئة أو بحثاً آخر.",
+    "emptyCatalog": "لا توجد أطباق بعد. أضف منتجات من لوحة الإدارة عند جاهزية الخادم.",
+    "loadError": "تعذّر تحميل القائمة.",
+    "retry": "إعادة المحاولة",
+    "reviews": "مراجعة",
+    "lowStock": "بقي {{count}} فقط",
+    "outOfStock": "غير متوفر",
+    "addToCart": "أضف للسلة",
+    "added": "تمت الإضافة!",
+    "addedToCart": "تمت الإضافة إلى السلة",
+    "addToCartError": "تعذّرت الإضافة إلى السلة",
+    "pagePrev": "السابق",
+    "pageNext": "التالي",
+    "pageStatus": "صفحة {{current}} من {{total}}"
+  },
+  "product": {
+    "backToMenu": "العودة للقائمة",
+    "invalid": "رابط المنتج غير صالح.",
+    "notFound": "لم نعثر على هذا الطبق.",
+    "loadError": "حدث خطأ أثناء تحميل المنتج.",
+    "noDescription": "لا يوجد وصف بعد — اسأل المطبخ عن تفاصيل التحضير.",
+    "inStock": "{{count}} متوفر",
+    "quantity": "الكمية",
+    "decreaseQty": "تقليل الكمية",
+    "increaseQty": "زيادة الكمية",
+    "subtotal": "المجموع الفرعي",
+    "addToCart": "أضف {{count}} للسلة",
+    "relatedTitle": "قد يعجبك أيضاً"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "subtitle": "راجع العناصر، عدّل الكميات، ثم أكمل الطلب.",
+    "empty": "سلتك فارغة. أضف شيئاً لذيذاً من القائمة.",
+    "browseMenu": "تصفح القائمة",
+    "items": "{{count}} عنصر في سلتك",
+    "continue": "متابعة تصفح القائمة",
+    "remove": "إزالة",
+    "clear": "إفراغ السلة",
+    "cleared": "تم إفراغ السلة",
+    "clearError": "تعذّر إفراغ السلة",
+    "updateError": "تعذّر تحديث الكمية",
+    "removeError": "تعذّر إزالة العنصر",
+    "summaryTitle": "ملخص الطلب",
+    "summaryItems": "{{count}} عنصراً",
+    "subtotal": "المجموع الفرعي",
+    "colProduct": "المنتج",
+    "colPrice": "السعر",
+    "colQty": "الكمية",
+    "colTotal": "الإجمالي",
+    "stockWarning": "المتوفر {{stock}} فقط — قلّل الكمية أو أزل العنصر.",
+    "unavailableProduct": "المنتج لم يعد متوفراً",
+    "loginToCheckout": "سجّل الدخول لإتمام الطلب والدفع بأمان.",
+    "checkoutAdminOnly": "الدفع متاح لحسابات العملاء فقط. استخدم حساب مستخدم أو تواصل مع الدعم.",
+    "deliveryAddress": "عنوان التوصيل",
+    "addressPlaceholder": "الشارع، المبنى، الشقة، أي اتجاهات…",
+    "paymentMethod": "طريقة الدفع",
+    "payCod": "الدفع عند الاستلام",
+    "payOnline": "أونلاين (بوابة تجريبية)",
+    "mockPaymentSuccess": "محاكاة نجاح الدفع الأونلاين (تطوير)",
+    "checkout": "إتمام الطلب",
+    "checkoutSuccess": "تم تقديم الطلب بنجاح!",
+    "checkoutError": "فشل إتمام الطلب",
+    "proceedCheckout": "المتابعة للدفع"
+  },
+  "checkout": {
+    "title": "إتمام الطلب",
+    "subtitle": "التوصيل والدفع والتأكيد — خطوات قصيرة.",
+    "progressLabel": "خطوات الدفع",
+    "stepAddress": "العنوان",
+    "stepPayment": "الدفع",
+    "stepReview": "المراجعة",
+    "backToCart": "العودة للسلة",
+    "next": "متابعة",
+    "back": "رجوع",
+    "placeOrder": "تأكيد الطلب",
+    "deliveryHeading": "إلى أين نوصل طلبك؟",
+    "deliveryHint": "اذكر المبنى والطابق وأي معلم للوصول السريع.",
+    "paymentHeading": "كيف تريد الدفع؟",
+    "payCodHint": "ادفع نقداً أو بالبطاقة عند الاستلام.",
+    "payOnlineHint": "دفع إلكتروني تجريبي للاختبار والعروض.",
+    "reviewHeading": "مراجعة وتأكيد",
+    "reviewAddress": "التوصيل إلى",
+    "reviewPayment": "الدفع",
+    "mockSuccessYes": "محاكاة نجاح",
+    "mockSuccessNo": "محاكاة رفض",
+    "sidebarTitle": "ملخص الطلب",
+    "sidebarItems": "{{count}} عنصراً"
+  },
+  "footer": {
+    "brand": "طلب طعام",
+    "tagline": "وجبات طازجة بتجربة حديثة وهادئة — اطلب في ثوانٍ.",
+    "rights": "© {{year}} طلب طعام. جميع الحقوق محفوظة.",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "contact": "اتصل بنا"
+  },
+  "home": {
+    "hero": {
+      "badge": "توصيل فاخر",
+      "title": "نكهة تستحق",
+      "titleAccent": "أن تُذكر دائماً",
+      "subtitle": "أطباق من مطابخ محترفة، توابل دافئة، وتوصيل سريع — ارتقِ بتجربتك الليلة.",
+      "orderNow": "اطلب الآن",
+      "viewMenu": "استكشف القائمة",
+      "deals": "عروض اليوم",
+      "ratingShort": "٤٫٩ · يحبه الجيران"
+    },
+    "featured": {
+      "badge": "اختيارات الشيف",
+      "title": "وجبات مميزة",
+      "subtitle": "أطباق يعيد طلبها ضيوفنا مراراً — تصفح، اضغط، واستمتع.",
+      "cta": "عرض القائمة كاملة",
+      "loadError": "تعذّر تحميل الأطباق المميزة. تحقق من الاتصال وحاول مرة أخرى.",
+      "retry": "إعادة المحاولة",
+      "empty": "لا توجد أطباق للعرض بعد. تصفّح القائمة الكاملة — المزيد قادم."
+    },
+    "categories": {
+      "title": "تصفح حسب المزاج",
+      "subtitle": "من فطور الأحد إلى وجبات منتصف الليل — كل مسار يقودك للنكهة.",
+      "explore": "← استكشف",
+      "items": [
+        {
+          "name": "بيتزا حرفية",
+          "desc": "عجينة متخمرة ببطء وخبز حجري وإضافات جريئة."
+        },
+        {
+          "name": "كلاسيكيات مريحة",
+          "desc": "برجر، سلطات، وبطاطس بمكونات حقيقية."
+        },
+        {
+          "name": "خفيف وطازج",
+          "desc": "سلطات وأطباق حبوب وعصائر دون التفريط باللذة."
+        },
+        {
+          "name": "حلويات ختامية",
+          "desc": "حلويات تُخبز طازجة كل صباح."
+        }
+      ]
+    },
+    "why": {
+      "title": "لماذا يختارنا الملايين",
+      "subtitle": "الفخامة ليست السعر — بل كيف يصل طعامك.",
+      "points": [
+        {
+          "title": "يصل في وقته",
+          "body": "أوقات تقدير حية وتغليف يحافظ على جمال الطبق."
+        },
+        {
+          "title": "ليالي توصيل مجاني",
+          "body": "للأعضاء: أمسيات دورية بتوصيل بلا تكلفة في منطقتك."
+        },
+        {
+          "title": "مطابخ موثوقة",
+          "body": "شركاء يختارون المكونات بمسؤولية ويطبخون على دفعات صغيرة."
+        },
+        {
+          "title": "صُنع بعناية",
+          "body": "وسوم حساسية ومعلومات واضحة ودعم بشري عند الحاجة."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "محبوب في كل حي",
+      "subtitle": "ضيوف حقيقيون ورضا حقيقي.",
+      "items": [
+        {
+          "quote": "التغليف كان دافئاً — أفضل برجر يصلني منذ سنوات.",
+          "author": "جوردن لي",
+          "role": "بروكلين"
+        },
+        {
+          "quote": "مكتبنا يطلب مرتين أسبوعياً. جودة ثابتة ودائماً في موعدها.",
+          "author": "بريا شاه",
+          "role": "مسؤولة عمليات"
+        },
+        {
+          "quote": "أخيراً تطبيق يبدو فاخراً بدون رسوم مبالغ فيها.",
+          "author": "ماتيو رويز",
+          "role": "أوستن"
+        }
+      ]
+    },
+    "footerCta": {
+      "title": "جوعان؟ وجبتك المفضلة القادمة بين يديك بنقرة.",
+      "subtitle": "تصفح العروض الموسمية، احفظ طلباتك المعتادة، وتتبع التوصيل لحظياً.",
+      "primary": "ابدأ الطلب",
+      "secondary": "عرض السلة"
+    }
+  },
+  "auth": {
+    "loginTitle": "مرحباً بعودتك",
+    "loginSubtitle": "سجّل الدخول لمتابعة الطلب.",
+    "heroBadge": "توصيل طازج",
+    "heroHeadline": "نكهات المطاعم إلى باب منزلك.",
+    "heroSub": "تتبع الطلبات لحظياً، احفظ المفضلة، وادفع بسرعة — تجربة هادئة لتناول الطعام بذوق.",
+    "heroChip1": "قوائم مختارة",
+    "heroChip2": "تتبع مباشر",
+    "orContinue": "أو المتابعة عبر",
+    "rememberMe": "تذكرني",
+    "continueGoogle": "المتابعة مع Google",
+    "continueApple": "المتابعة مع Apple",
+    "socialComingSoon": "قريباً",
+    "socialHint": "تسجيل الدخول الاجتماعي متاح لاحقاً.",
+    "registerHeroBadge": "انضم إلينا",
+    "registerHeroHeadline": "أنشئ ملفك في ثوانٍ.",
+    "registerHeroSub": "احفظ السلة، أعد الطلب المفضل، وادفع بلمسة — مصمّم لمن يقدّر وقته.",
+    "forgotHeroBadge": "استعادة الحساب",
+    "forgotHeroHeadline": "أعد الوصول بأمان.",
+    "forgotHeroSub": "نرسل رمزاً لمرة واحدة لتختار كلمة مرور جديدة وتعود للطلب.",
+    "otpHeroBadge": "تأكيد الهوية",
+    "otpHeroHeadline": "راجع بريدك.",
+    "otpHeroSub": "أدخل الرمز المكوّن من 6 أرقام — صلاحيته دقائق لأمانك.",
+    "resetHeroBadge": "إعادة تعيين آمنة",
+    "resetHeroHeadline": "اختر كلمة مرور قوية.",
+    "resetHeroSub": "استخدم كلمة لم تسبق استخدامها — ثم تُسجَّل دخولك وتتابع الطلب.",
+    "loginSuccess": "تم تسجيل الدخول بنجاح.",
+    "loginError": "تعذّر تسجيل الدخول.",
+    "signingIn": "جاري الدخول…",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم الكامل",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "passwordHint": "ثمانية أحرف على الأقل.",
+    "signIn": "دخول",
+    "noAccount": "ليس لديك حساب؟",
+    "registerCta": "إنشاء حساب",
+    "forgotLink": "نسيت كلمة المرور؟",
+    "registerTitle": "إنشاء حساب",
+    "registerSubtitle": "انضم لحفظ السلة وتتبع الطلبات والدفع بسرعة.",
+    "createAccount": "إنشاء الحساب",
+    "creatingAccount": "جاري الإنشاء…",
+    "registerSuccess": "تم إنشاء الحساب.",
+    "registerError": "تعذّر التسجيل.",
+    "haveAccount": "لديك حساب؟",
+    "forgotTitle": "استعادة كلمة المرور",
+    "forgotSubtitle": "أدخل بريدك لإرسال الخطوات التالية (في التطوير يُطبع الرمز في سجل الخادم).",
+    "sendResetLink": "إرسال التعليمات",
+    "sending": "جاري الإرسال…",
+    "forgotGeneric": "إذا وُجد حساب لهذا البريد، سجّلنا التعليمات.",
+    "forgotError": "حدث خطأ.",
+    "backToLogin": "العودة لتسجيل الدخول",
+    "otpTitle": "تحقق من بريدك",
+    "otpSubtitle": "أدخل الرمز المكوّن من 6 أرقام.",
+    "otpSentTo": "طُلب الرمز لـ",
+    "otpLabel": "رمز التحقق",
+    "otpHint": "أرقام فقط — تنتهي صلاحيته خلال 15 دقيقة.",
+    "verifyOtp": "تحقق من الرمز",
+    "verifying": "جاري التحقق…",
+    "otpVerified": "تم قبول الرمز.",
+    "otpError": "تعذّر التحقق.",
+    "useDifferentEmail": "استخدام بريد آخر",
+    "resetTitle": "كلمة مرور جديدة",
+    "resetSubtitle": "اختر كلمة قوية ولم تستخدمها من قبل.",
+    "savePassword": "حفظ كلمة المرور",
+    "updatingPassword": "جاري الحفظ…",
+    "resetSuccess": "تم تحديث كلمة المرور وتم تسجيل دخولك.",
+    "resetError": "تعذّر إعادة التعيين.",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "errEmailRequired": "البريد مطلوب.",
+    "errEmailInvalid": "أدخل بريداً صالحاً.",
+    "errPasswordRequired": "كلمة المرور مطلوبة.",
+    "errPasswordShort": "كلمة المرور قصيرة جداً.",
+    "errPasswordWeak": "استخدم 8 أحرف على الأقل.",
+    "errPasswordMismatch": "كلمتا المرور غير متطابقتين.",
+    "errNameRequired": "الاسم مطلوب.",
+    "errNameShort": "الاسم قصير جداً.",
+    "errOtpInvalid": "أدخل الرمز المكوّن من 6 أرقام.",
+    "errUnexpected": "استجابة غير متوقعة من الخادم.",
+    "demoHint": "يُعاد الرمز في استجابة API ويُخزَّن للمسارات المحمية."
+  },
+  "orders": {
+    "title": "طلباتي",
+    "subtitle": "تابع التوصيل واطلع على إيصالات مشترياتك الأخيرة.",
+    "empty": "لا توجد طلبات بعد.",
+    "loadError": "تعذّر تحميل طلباتك.",
+    "detailError": "تعذّر تحميل هذا الطلب.",
+    "adminOnly": "سجل الطلبات متاح لحسابات العملاء.",
+    "backToList": "العودة للطلبات",
+    "orderLabel": "طلب",
+    "placedAt": "تاريخ الطلب",
+    "address": "عنوان التوصيل",
+    "payment": "الدفع",
+    "paymentStatus": "حالة الدفع",
+    "itemsHeading": "العناصر",
+    "unknownItem": "عنصر",
+    "trackingTitle": "تقدّم التوصيل",
+    "cancelledBanner": "تم إلغاء هذا الطلب.",
+    "inProgress": "قيد التنفيذ…",
+    "statusTitle": "الحالة الحالية",
+    "statusHint": "يتحدّد الخط الزمني مع تقدّم طلبك في المطبخ والتوصيل.",
+    "status": {
+      "PENDING": "قيد الانتظار",
+      "CONFIRMED": "مؤكد",
+      "PREPARING": "قيد التحضير",
+      "ON_THE_WAY": "في الطريق",
+      "DELIVERED": "تم التسليم",
+      "CANCELLED": "ملغى"
+    }
+  },
+  "admin": {
+    "brand": "لوحة الإدارة",
+    "panelTitle": "الإدارة",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "close": "إغلاق",
+    "backToStore": "العودة للمتجر",
+    "nav": {
+      "dashboard": "نظرة عامة",
+      "products": "المنتجات",
+      "orders": "الطلبات",
+      "users": "المستخدمون"
+    },
+    "dashboardTitle": "نظرة عامة",
+    "dashboardSubtitle": "مؤشرات الأداء للمطبخ والتوصيل.",
+    "loadError": "تعذّر تحميل بيانات الإدارة.",
+    "stats": {
+      "customers": "العملاء",
+      "customersHint": "حسابات مسجّلة",
+      "orders": "الطلبات",
+      "ordersHint": "جميع الطلبات في النظام",
+      "revenueDelivered": "إيرادات مُسلَّمة",
+      "revenueDeliveredHint": "مجموع الطلبات المكتملة",
+      "revenueCancelled": "إيرادات ملغاة",
+      "revenueCancelledHint": "طلبات ملغاة أو مستردة"
+    },
+    "chart": {
+      "activity": "لمحة النشاط",
+      "customers": "العملاء",
+      "ordersAxis": "الطلبات",
+      "count": "العدد",
+      "revenueMix": "توزيع الإيرادات",
+      "deliveredRev": "مُسلَّم",
+      "pipelineRev": "قيد التنفيذ",
+      "cancelledRev": "ملغى",
+      "noRevenue": "لا توجد إيرادات مسجّلة بعد."
+    },
+    "recentOrders": "أحدث الطلبات",
+    "noRecentOrders": "لا توجد طلبات بعد.",
+    "table": {
+      "customer": "العميل",
+      "total": "الإجمالي",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "payment": "الدفع",
+      "actions": "إجراءات",
+      "product": "المنتج",
+      "category": "الفئة",
+      "price": "السعر",
+      "stock": "المخزون"
+    },
+    "pagination": {
+      "showing": "{{from}}–{{to}} من {{total}}",
+      "pageStatus": "صفحة {{page}} / {{pages}}"
+    },
+    "productsTitle": "المنتجات",
+    "productsSubtitle": "ابحث في المخزون وراقب النقص وحدّث القائمة.",
+    "searchProducts": "ابحث بالاسم أو الوصف…",
+    "allCategories": "كل الفئات",
+    "lowStockOnly": "مخزون منخفض",
+    "addProduct": "إضافة منتج",
+    "editProduct": "تعديل منتج",
+    "newProduct": "منتج جديد",
+    "productFormHint": "الأسعار والمخزون يتزامنان مع القائمة مباشرة.",
+    "fieldName": "الاسم (إنجليزي)",
+    "fieldArabicName": "الاسم (عربي)",
+    "fieldPrice": "السعر",
+    "fieldStock": "المخزون",
+    "fieldCategory": "الفئة",
+    "selectCategory": "اختر الفئة",
+    "fieldDescription": "الوصف",
+    "fieldArabicDescription": "الوصف بالعربية",
+    "fieldImageUrl": "رابط الصورة",
+    "fieldImageFile": "رفع صورة",
+    "imageFileHint": "JPEG أو PNG أو WebP أو GIF. تُحفظ على Cloudinary عند الحفظ.",
+    "imageOptional": "اختياري — الصق رابطًا أو استخدم الرفع أعلاه.",
+    "imageUploadError": "تعذّر رفع الصورة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "productsEmpty": "لا توجد منتجات مطابقة.",
+    "confirmDeleteTitle": "تأكيد الحذف؟",
+    "confirmDeleteProduct": "حذف «{{name}}»؟ لا يمكن التراجع.",
+    "productCreated": "تم إنشاء المنتج",
+    "productUpdated": "تم تحديث المنتج",
+    "productDeleted": "تم حذف المنتج",
+    "productSaveError": "تعذّر حفظ المنتج",
+    "productDeleteError": "تعذّر حذف المنتج",
+    "ordersTitle": "الطلبات",
+    "ordersSubtitle": "صفِّ حسب الحالة وابحث وحدّث حالة التنفيذ.",
+    "searchOrders": "ابحث برقم الطلب أو البريد أو الاسم…",
+    "allStatuses": "كل الحالات",
+    "ordersEmpty": "لا توجد طلبات مطابقة.",
+    "orderStatusUpdated": "تم تحديث حالة الطلب",
+    "orderStatusError": "تعذّر تحديث الحالة",
+    "usersTitle": "المستخدمون",
+    "usersSubtitle": "لمحة عن التسجيل — الدليل التفصيلي يحتاج نقطة نهاية خلفية.",
+    "users": {
+      "registeredCustomers": "العملاء المسجّلون",
+      "registeredHint": "حسابات USER التي يمكنها الطلب",
+      "adminAccess": "صلاحية الإدارة",
+      "youAreAdmin": "جلسة نشطة",
+      "adminHint": "أنت مسجّل كمسؤول بصلاحيات كاملة.",
+      "insightsTitle": "حول إحصاءات المستخدمين",
+      "insightsBody": "الواجهة الحالية تعرض عدد العملاء الإجمالي من نقطة لوحة التحكم. يمكن إضافة دليل مستخدمين مع تصفية وتصدير عند توفر مسار قائمة مستخدمين في الخادم."
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "body": "هذا المسار محمي. صِل تسجيل الدخول بواجهة API لعرض البيانات الحقيقية."
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "back": "العودة للرئيسية"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية",
+    "switchLabel": "اللغة",
+    "switchAria": "اختر لغة الواجهة"
+  }
+}

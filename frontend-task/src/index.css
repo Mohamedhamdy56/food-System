@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+/* Design tokens — https://tailwindcss.com/docs/theme */
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #ff7a00;
+  --color-secondary: #1f2937;
+  --color-accent: #ffc107;
+  --color-background: #fff7ed;
+  --color-surface: #ffffff;
+
+  --color-gray-text: #6b7280;
+  --color-gray-muted: #9ca3af;
+  --color-gray-dark: #374151;
+
+  --shadow-soft: 0 4px 14px rgba(31, 41, 55, 0.08);
+  --shadow-soft-lg: 0 12px 40px rgba(31, 41, 55, 0.12);
+  --shadow-soft-xl: 0 20px 50px rgba(31, 41, 55, 0.14);
+
+  --radius-card: 1rem;
+  --radius-input: 0.75rem;
+  --radius-button: 9999px;
+
+  /* Vertical rhythm — sections use multiples for consistency */
+  --section-y-sm: 2rem;
+  --section-y-md: 3rem;
+  --section-y-lg: 4rem;
+}
+
+/* Tailwind `rtl:` variants match when `html[dir="rtl"]` (set by i18next). */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    background-image: radial-gradient(
+      ellipse 100% 60% at 50% -30%,
+      color-mix(in srgb, var(--color-primary) 14%, transparent),
+      transparent 55%
+    );
+    color: var(--color-gray-dark);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[dir='rtl'] body {
+    font-family:
+      'Tajawal',
+      'Noto Sans Arabic',
+      ui-sans-serif,
+      system-ui,
+      sans-serif;
+    text-align: start;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--color-primary) 28%, transparent);
+  }
+
+  :where(a[href]):focus-visible {
+    outline: 2px solid color-mix(in srgb, var(--color-primary) 65%, transparent);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

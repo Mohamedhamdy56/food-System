@@ -1,0 +1,6 @@
+export { HeroSection } from './HeroSection.jsx'
+export { FeaturedMeals } from './FeaturedMeals.jsx'
+export { CategoriesSection } from './CategoriesSection.jsx'
+export { WhyChooseUs } from './WhyChooseUs.jsx'
+export { TestimonialsSection } from './TestimonialsSection.jsx'
+export { FooterCTASection } from './FooterCTASection.jsx'

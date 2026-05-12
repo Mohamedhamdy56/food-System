@@ -1,0 +1,453 @@
+{
+  "app": {
+    "name": "Food Order"
+  },
+  "errors": {
+    "network": "Unable to reach the server. Check your connection.",
+    "unexpected": "Something went wrong"
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "paginationNav": "Pagination"
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "cart": "Cart",
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "admin": "Admin",
+    "ariaMain": "Main navigation",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "menu": {
+    "title": "Our menu",
+    "subtitle": "Search, filter by category, and add favorites — picked fresh from the kitchen.",
+    "searchPlaceholder": "Search dishes, ingredients…",
+    "allCategories": "All",
+    "resultsMeta": "{{showing}} items · {{total}} matching",
+    "noResults": "No dishes match your filters. Try another category or search.",
+    "emptyCatalog": "No dishes yet. Seed products in the admin API when your backend is ready.",
+    "loadError": "Could not load the menu.",
+    "retry": "Try again",
+    "reviews": "reviews",
+    "lowStock": "Only {{count}} left",
+    "outOfStock": "Out of stock",
+    "addToCart": "Add to cart",
+    "added": "Added!",
+    "addedToCart": "Added to cart",
+    "addToCartError": "Could not add to cart",
+    "pagePrev": "Previous",
+    "pageNext": "Next",
+    "pageStatus": "Page {{current}} of {{total}}"
+  },
+  "product": {
+    "backToMenu": "Back to menu",
+    "invalid": "This product link is not valid.",
+    "notFound": "We couldn’t find that dish.",
+    "loadError": "Something went wrong loading this product.",
+    "noDescription": "No description yet — ask the kitchen for today’s prep notes.",
+    "inStock": "{{count}} in stock",
+    "quantity": "Quantity",
+    "decreaseQty": "Decrease quantity",
+    "increaseQty": "Increase quantity",
+    "subtotal": "Subtotal",
+    "addToCart": "Add {{count}} to cart",
+    "relatedTitle": "You may also like"
+  },
+  "cart": {
+    "title": "Your cart",
+    "subtitle": "Review items, adjust quantities, then head to checkout.",
+    "empty": "Your cart is empty. Add something delicious from the menu.",
+    "browseMenu": "Browse menu",
+    "items": "{{count}} item(s) in your cart",
+    "continue": "Continue browsing menu",
+    "remove": "Remove",
+    "clear": "Clear cart",
+    "cleared": "Cart cleared",
+    "clearError": "Could not clear cart",
+    "updateError": "Could not update quantity",
+    "removeError": "Could not remove item",
+    "summaryTitle": "Order summary",
+    "summaryItems": "{{count}} items",
+    "subtotal": "Subtotal",
+    "colProduct": "Product",
+    "colPrice": "Price",
+    "colQty": "Qty",
+    "colTotal": "Total",
+    "stockWarning": "Only {{stock}} left in stock — reduce quantity or remove.",
+    "unavailableProduct": "Product no longer available",
+    "loginToCheckout": "Sign in to complete your order and pay securely.",
+    "checkoutAdminOnly": "Checkout is available for customer accounts. Use a user profile or contact support.",
+    "deliveryAddress": "Delivery address",
+    "addressPlaceholder": "Street, building, apartment, directions…",
+    "paymentMethod": "Payment method",
+    "payCod": "Cash on delivery",
+    "payOnline": "Online (mock gateway)",
+    "mockPaymentSuccess": "Simulate successful online payment (dev)",
+    "checkout": "Checkout",
+    "checkoutSuccess": "Order placed successfully!",
+    "checkoutError": "Checkout failed",
+    "proceedCheckout": "Proceed to checkout"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "subtitle": "Delivery, payment, and confirmation — a few quick steps.",
+    "progressLabel": "Checkout steps",
+    "stepAddress": "Address",
+    "stepPayment": "Payment",
+    "stepReview": "Review",
+    "backToCart": "Back to cart",
+    "next": "Continue",
+    "back": "Back",
+    "placeOrder": "Place order",
+    "deliveryHeading": "Where should we deliver?",
+    "deliveryHint": "Include building, floor, and any landmarks so the courier finds you fast.",
+    "paymentHeading": "How would you like to pay?",
+    "payCodHint": "Pay with cash or card when your order arrives.",
+    "payOnlineHint": "Simulated card payment for testing — safe for demos.",
+    "reviewHeading": "Review & confirm",
+    "reviewAddress": "Deliver to",
+    "reviewPayment": "Payment",
+    "mockSuccessYes": "mock success",
+    "mockSuccessNo": "mock decline",
+    "sidebarTitle": "Order summary",
+    "sidebarItems": "{{count}} items"
+  },
+  "footer": {
+    "brand": "Food Order",
+    "tagline": "Fresh meals with a calm, modern experience — order in seconds.",
+    "rights": "© {{year}} Food Order. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "badge": "Premium delivery",
+      "title": "Flavor worth",
+      "titleAccent": "craving again",
+      "subtitle": "Chef-crafted dishes, warm spices, and lightning-fast delivery — taste the upgrade tonight.",
+      "orderNow": "Order now",
+      "viewMenu": "Explore menu",
+      "deals": "Today's deals",
+      "ratingShort": "4.9 · loved locally"
+    },
+    "featured": {
+      "badge": "Chef's picks",
+      "title": "Featured meals",
+      "subtitle": "Hand-plated favorites our guests order again and again — scroll, tap, enjoy.",
+      "cta": "See full menu",
+      "loadError": "Could not load featured dishes. Check your connection and try again.",
+      "retry": "Try again",
+      "empty": "No dishes to highlight yet. Browse the full menu — more plates are on the way."
+    },
+    "categories": {
+      "title": "Browse by craving",
+      "subtitle": "From Sunday brunch to midnight snacks — every lane leads to flavor.",
+      "explore": "Explore →",
+      "items": [
+        {
+          "name": "Artisan pizza",
+          "desc": "Stone-baked crusts, slow-proofed dough, bold toppings."
+        },
+        {
+          "name": "Comfort classics",
+          "desc": "Burgers, bowls, and fries done with real ingredients."
+        },
+        {
+          "name": "Fresh & light",
+          "desc": "Salads, grain bowls, and juices that still feel indulgent."
+        },
+        {
+          "name": "Sweet finish",
+          "desc": "Desserts and treats baked fresh every morning."
+        }
+      ]
+    },
+    "why": {
+      "title": "Why millions choose us",
+      "subtitle": "Premium isn’t a price tag — it’s how your meal arrives.",
+      "points": [
+        {
+          "title": "Arrives on time",
+          "body": "Live ETAs and careful packaging keep every dish camera-ready."
+        },
+        {
+          "title": "Free delivery nights",
+          "body": "Members unlock rotating evenings with $0 delivery in your zone."
+        },
+        {
+          "title": "Trusted kitchens",
+          "body": "We partner with chefs who source responsibly and cook in small batches."
+        },
+        {
+          "title": "Made with care",
+          "body": "Allergen-friendly tags, nutrition clarity, and human support when you need it."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Loved in every neighborhood",
+      "subtitle": "Real guests. Real cravings satisfied.",
+      "items": [
+        {
+          "quote": "The packaging still felt warm — best burger delivery I've had in years.",
+          "author": "Jordan Lee",
+          "role": "Brooklyn, NY"
+        },
+        {
+          "quote": "Our office orders twice a week. Consistent quality and always on time.",
+          "author": "Priya Shah",
+          "role": "Operations lead"
+        },
+        {
+          "quote": "Finally an app that feels premium without the ridiculous fees.",
+          "author": "Mateo Ruiz",
+          "role": "Austin, TX"
+        }
+      ]
+    },
+    "footerCta": {
+      "title": "Hungry? Your next favorite meal is one tap away.",
+      "subtitle": "Browse seasonal specials, save your go-to orders, and track delivery in real time.",
+      "primary": "Start ordering",
+      "secondary": "View cart"
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to continue ordering.",
+    "heroBadge": "Fresh delivery",
+    "heroHeadline": "Restaurant flavors at your door.",
+    "heroSub": "Track orders in real time, save favorites, and checkout in seconds — the calm way to eat well.",
+    "heroChip1": "Chef-crafted menus",
+    "heroChip2": "Live order tracking",
+    "orContinue": "Or continue with",
+    "rememberMe": "Remember me",
+    "continueGoogle": "Continue with Google",
+    "continueApple": "Continue with Apple",
+    "socialComingSoon": "Coming soon",
+    "socialHint": "Social sign-in will be available in a future release.",
+    "registerHeroBadge": "Join us",
+    "registerHeroHeadline": "Create your profile in seconds.",
+    "registerHeroSub": "Save carts, reorder favorites, and checkout with one tap — built for busy appetites.",
+    "forgotHeroBadge": "Account recovery",
+    "forgotHeroHeadline": "Reset access safely.",
+    "forgotHeroSub": "We’ll email a one-time code so you can choose a new password and get back to ordering.",
+    "otpHeroBadge": "Verify it’s you",
+    "otpHeroHeadline": "Check your inbox.",
+    "otpHeroSub": "Enter the 6-digit code we sent — it expires in minutes for your security.",
+    "resetHeroBadge": "Secure reset",
+    "resetHeroHeadline": "Choose a strong new password.",
+    "resetHeroSub": "Pick something unique you haven’t used elsewhere — then you’re logged in and ready to order.",
+    "loginSuccess": "Signed in successfully.",
+    "loginError": "Could not sign in.",
+    "signingIn": "Signing in…",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordHint": "At least 8 characters.",
+    "signIn": "Sign in",
+    "noAccount": "Don’t have an account?",
+    "registerCta": "Create one",
+    "forgotLink": "Forgot password?",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Join to save carts, track orders, and checkout faster.",
+    "createAccount": "Create account",
+    "creatingAccount": "Creating…",
+    "registerSuccess": "Account created. You’re in!",
+    "registerError": "Could not register.",
+    "haveAccount": "Already have an account?",
+    "forgotTitle": "Reset your password",
+    "forgotSubtitle": "Enter your email and we’ll send next steps (OTP in development is logged on the server).",
+    "sendResetLink": "Send instructions",
+    "sending": "Sending…",
+    "forgotGeneric": "If an account exists for this email, further instructions have been recorded.",
+    "forgotError": "Something went wrong.",
+    "backToLogin": "Back to login",
+    "otpTitle": "Verify your email",
+    "otpSubtitle": "Enter the 6-digit code we sent.",
+    "otpSentTo": "Code requested for",
+    "otpLabel": "One-time code",
+    "otpHint": "Numbers only — expires in 15 minutes.",
+    "verifyOtp": "Verify code",
+    "verifying": "Verifying…",
+    "otpVerified": "Code accepted.",
+    "otpError": "Could not verify code.",
+    "useDifferentEmail": "Use a different email",
+    "resetTitle": "Choose a new password",
+    "resetSubtitle": "Pick a strong password you haven’t used elsewhere.",
+    "savePassword": "Save password",
+    "updatingPassword": "Saving…",
+    "resetSuccess": "Password updated. You’re logged in.",
+    "resetError": "Could not reset password.",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "errEmailRequired": "Email is required.",
+    "errEmailInvalid": "Enter a valid email address.",
+    "errPasswordRequired": "Password is required.",
+    "errPasswordShort": "Password is too short.",
+    "errPasswordWeak": "Use at least 8 characters.",
+    "errPasswordMismatch": "Passwords do not match.",
+    "errNameRequired": "Name is required.",
+    "errNameShort": "Name looks too short.",
+    "errOtpInvalid": "Enter the 6-digit code.",
+    "errUnexpected": "Unexpected response from server.",
+    "demoHint": "JWT is returned in the API response and stored for protected routes."
+  },
+  "orders": {
+    "title": "Your orders",
+    "subtitle": "Track deliveries and open receipts from recent purchases.",
+    "empty": "You don’t have any orders yet.",
+    "loadError": "Could not load your orders.",
+    "detailError": "Could not load this order.",
+    "adminOnly": "Order history is available for customer accounts.",
+    "backToList": "Back to orders",
+    "orderLabel": "Order",
+    "placedAt": "Placed on",
+    "address": "Delivery address",
+    "payment": "Payment",
+    "paymentStatus": "Payment status",
+    "itemsHeading": "Items",
+    "unknownItem": "Item",
+    "trackingTitle": "Delivery progress",
+    "cancelledBanner": "This order was cancelled.",
+    "inProgress": "In progress…",
+    "statusTitle": "Current status",
+    "statusHint": "Timeline updates as your order moves through the kitchen and courier.",
+    "status": {
+      "PENDING": "Pending",
+      "CONFIRMED": "Confirmed",
+      "PREPARING": "Preparing",
+      "ON_THE_WAY": "On the way",
+      "DELIVERED": "Delivered",
+      "CANCELLED": "Cancelled"
+    }
+  },
+  "admin": {
+    "brand": "Food Admin",
+    "panelTitle": "Admin",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close menu",
+    "close": "Close",
+    "backToStore": "Back to storefront",
+    "nav": {
+      "dashboard": "Overview",
+      "products": "Products",
+      "orders": "Orders",
+      "users": "Users"
+    },
+    "dashboardTitle": "Overview",
+    "dashboardSubtitle": "High-level performance for your kitchen and delivery ops.",
+    "loadError": "Could not load admin data.",
+    "stats": {
+      "customers": "Customers",
+      "customersHint": "Registered customer accounts",
+      "orders": "Orders",
+      "ordersHint": "All orders in the system",
+      "revenueDelivered": "Delivered revenue",
+      "revenueDeliveredHint": "Sum of completed deliveries",
+      "revenueCancelled": "Cancelled revenue",
+      "revenueCancelledHint": "Orders lost or refunded"
+    },
+    "chart": {
+      "activity": "Activity snapshot",
+      "customers": "Customers",
+      "ordersAxis": "Orders",
+      "count": "Count",
+      "revenueMix": "Revenue breakdown",
+      "deliveredRev": "Delivered",
+      "pipelineRev": "In progress",
+      "cancelledRev": "Cancelled",
+      "noRevenue": "No revenue recorded yet."
+    },
+    "recentOrders": "Recent orders",
+    "noRecentOrders": "No orders yet.",
+    "table": {
+      "customer": "Customer",
+      "total": "Total",
+      "status": "Status",
+      "date": "Date",
+      "payment": "Payment",
+      "actions": "Actions",
+      "product": "Product",
+      "category": "Category",
+      "price": "Price",
+      "stock": "Stock"
+    },
+    "pagination": {
+      "showing": "{{from}}–{{to}} of {{total}}",
+      "pageStatus": "Page {{page}} / {{pages}}"
+    },
+    "productsTitle": "Products",
+    "productsSubtitle": "Search inventory, flag low stock, and curate your catalog.",
+    "searchProducts": "Search by name or description…",
+    "allCategories": "All categories",
+    "lowStockOnly": "Low stock",
+    "addProduct": "Add product",
+    "editProduct": "Edit product",
+    "newProduct": "New product",
+    "productFormHint": "Prices and stock sync instantly with the live menu.",
+    "fieldName": "Name (English)",
+    "fieldArabicName": "Name (Arabic)",
+    "fieldPrice": "Price",
+    "fieldStock": "Stock",
+    "fieldCategory": "Category",
+    "selectCategory": "Select category",
+    "fieldDescription": "Description",
+    "fieldArabicDescription": "Arabic description",
+    "fieldImageUrl": "Image URL",
+    "fieldImageFile": "Upload image",
+    "imageFileHint": "JPEG, PNG, WebP, or GIF. Stored on Cloudinary when you save.",
+    "imageOptional": "Optional — paste a hosted link, or use upload above.",
+    "imageUploadError": "Could not upload image",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "productsEmpty": "No products match your filters.",
+    "confirmDeleteTitle": "Delete this item?",
+    "confirmDeleteProduct": "Delete “{{name}}”? This cannot be undone.",
+    "productCreated": "Product created",
+    "productUpdated": "Product updated",
+    "productDeleted": "Product removed",
+    "productSaveError": "Could not save product",
+    "productDeleteError": "Could not delete product",
+    "ordersTitle": "Orders",
+    "ordersSubtitle": "Filter by status, search customers, and update fulfilment.",
+    "searchOrders": "Search by order ID, email, or name…",
+    "allStatuses": "All statuses",
+    "ordersEmpty": "No orders match your filters.",
+    "orderStatusUpdated": "Order status updated",
+    "orderStatusError": "Could not update status",
+    "usersTitle": "Users",
+    "usersSubtitle": "Registration snapshot — detailed directory requires backend support.",
+    "users": {
+      "registeredCustomers": "Registered customers",
+      "registeredHint": "USER accounts that can place orders",
+      "adminAccess": "Administrator access",
+      "youAreAdmin": "Active session",
+      "adminHint": "You are signed in with full admin privileges.",
+      "insightsTitle": "About user analytics",
+      "insightsBody": "The API currently exposes aggregate customer counts on the dashboard endpoint. A dedicated user directory with filters and exports can be added when your backend exposes a users listing route."
+    }
+  },
+  "dashboard": {
+    "title": "Your dashboard",
+    "body": "This route is protected. Connect login to your API to populate real data."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back home"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية",
+    "switchLabel": "Language",
+    "switchAria": "Choose interface language"
+  }
+}
